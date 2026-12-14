@@ -1,0 +1,9 @@
+# Giao diện web và đọc file
+streamlit
+python-docx     # đọc file .docx
+pypdf           # đọc file .pdf
+
+# ViT5 viết lại bản tóm tắt
+transformers
+torch
+sentencepiece
