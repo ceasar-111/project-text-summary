@@ -1,0 +1,3 @@
+streamlit
+python-docx     # đọc file .docx
+pypdf           # đọc file .pdf
